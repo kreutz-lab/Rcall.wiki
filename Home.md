@@ -1,8 +1,10 @@
 Rcall provides a function interface for direct access to R packages within Matlab. R commands are collected in a temporary R script which is then executed via command line. Rcall works on all standard operating systems such as Windows, Linux and Mac and enables automated execution of R commands in a Matlab environment.
 
+# Implementation
+
 [[Images/Rcall.png | width=600px]]
 
-**Example**
+# Example
 
 To illustrate the use of Rcall, a differential expression and clustering analysis is performed on an example data set. The data set comprises the occurrence and types of cardiac arrhythmia depending on patient-specific predictor variables \cite{Guvenir1998}.
 In the first line, R is initialized and the R packages are set to $R.matlab$ and $limma$ \cite{limma}. 
