@@ -2,6 +2,8 @@ Rcall provides a function interface for direct access to R packages within Matla
 
 # Implementation
 
+Once the Rcall folder is added to the Matlab path, Rcall can be used in any Matlab script. The usual application of Rcall is to prefer performing the analysis in R or to compare the results of both programming languages. Using Rcall involves passing all necessary data to R, performing computations according to the user input, and sending the results back to Matlab for further use. In total, the Rcall application consists of five main steps, which are shown in more detail in the following Figure:
+
 [[Images/Rcall.png | width=600px]]
 
 # Example
