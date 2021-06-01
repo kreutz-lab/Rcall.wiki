@@ -44,5 +44,7 @@ Rcall does not support R functions which require user input. Graphical visualiza
 
 # References
 Guvenir, H. A., Acar, B., Demiroz, G., and Cekin, A. (1998). A Supervised Machine Learning Algorithm for Arrhythmia Analysis. In Proc. Computers in Cardiology Conference, pages 433–436.
+
 Ritchie, M. E., Phipson, B., Wu, D., Hu, Y., Law, C. W., Shi, W., and Smyth, G. K. (2015). limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research, 43(7), e47. 
+
 Bengtsson, H. and Jacobson, A. (2018). R.matlab: Read and Write MAT Files and Call MATLAB from Within R. R package version 3.6.2.
