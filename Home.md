@@ -33,17 +33,17 @@ With the Rpull function in line 12 the R script is evaluated and the results are
 
 As a second example, a clustering analysis is performed on the same data:
 ```
-Rrun('tiff("ClusterArrhythmia.tiff")')
-Rrun('h <- heatmap(dat,row=NA)')
-Rrun('cl <- h$colInd')
-Rrun('dev.off()')
-cl = Rpull('cl');
+13 Rrun('tiff("ClusterArrhythmia.tiff")')
+14 Rrun('h <- heatmap(dat,row=NA)')
+15 Rrun('cl <- h$colInd')
+16 Rrun('dev.off()')
+17 cl = Rpull('cl');
 ```
 The index permutations and dendograms of the patient clustering are stored in the list 'h'. But just the column indices 'cl' of the clutering analysis are passed back to Matlab.
 
 In the end, all temporary variables and R scripts are cleared.
 ```
-12 Rclear
+18 Rclear
 ```
 
 
