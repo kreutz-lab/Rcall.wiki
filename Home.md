@@ -4,19 +4,30 @@
 Rcall provides a function interface for direct access to R packages within Matlab. R commands are collected in a temporary R script which is then executed via command line. Rcall works on all standard operating systems such as Windows, Linux and Mac and enables automated execution of R commands in a Matlab environment.
 
 ## Usage
+```
 Rinit([Rpackages, Rpath, Rlibpath])
+
 Rpush(var)
+
 Rrun(Rcommand)
+
 Rpull(varstr)
+
 Rclear
+```
 
 ## Arguments
-Rpackages – cell strings of the R package names which to attach (alternatively the R packages can be defined in Rrun(‘library(Rpackage)’))
-Rpath – string describing the location of the R.exe installation
-Rlibpath – string describing the location of R library trees to search through
-Var – variables of any type which to pass to R
-Rcommand – string of the R command which is word by word written into the executed R script
-Varstring – string of the variable name to be loaded
+**Rpackages** – cell strings of the R package names which to attach (alternatively the R packages can be defined in Rrun(‘library(Rpackage)’))
+
+**Rpath** – string describing the location of the R.exe installation
+
+**Rlibpath** – string describing the location of R library trees to search through
+
+**var** – variables of any type which to pass to R
+
+**Rcommand** – string of the R command which is word by word written into the executed R script
+
+**varstring** – string of the variable name to be loaded
 
 ## Implementation
 Once the Rcall folder is added to the Matlab path, Rcall can be used in any Matlab script. The usual application of Rcall is to prefer performing the analysis in R or to compare the results of both programming languages. Using Rcall involves passing all necessary data to R, performing computations according to the user input, and sending the results back to Matlab for further use. In total, the Rcall application consists of five main steps, which are shown in the following Figure.
@@ -66,5 +77,6 @@ In the end, all temporary variables and R scripts are cleared.
 ```
 
 ## References
-Ritchie, M. E., Phipson, B., Wu, D., Hu, Y., Law, C. W., Shi, W., and Smyth, G. K. (2015). limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research, 43(7), e47. DOI 10.1093/nar/gkv007.
-Bengtsson, H. and Jacobson, A. (2018). R.matlab: Read and Write MAT Files and Call MATLAB from Within R. URL https://CRAN.R-project.org/package=R.matlab.
+Ritchie, M. E., Phipson, B., Wu, D., Hu, Y., Law, C. W., Shi, W., and Smyth, G. K. (2015). limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research, 43(7), e47. DOI [10.1093/nar/gkv007](https://academic.oup.com/nar/article/43/7/e47/2414268).
+
+Bengtsson, H. and Jacobson, A. (2018). R.matlab: Read and Write MAT Files and Call MATLAB from Within R. URL [https://CRAN.R-project.org/package=R.matlab] (https://CRAN.R-project.org/package=R.matlab).
